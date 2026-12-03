@@ -61,6 +61,10 @@ launch_option=bash -c 'cmd=("$@"); for i in "${!cmd[@]}"; do if [[ ${cmd[i]} == 
 instruction=No special steps needed. Just play!
 launch_option=bash -c "cmd=(%command%)"'; cmd[-1]=$PWD/SwGame/Binaries/Win64/SwGame-Win64-Shipping.exe; "${cmd[@]}"'
 
+[4115450]
+instruction=No special steps needed. Just play!
+launch_option=bash -c "cmd=(%command%)"'; cmd[-1]=$PWD/platform/steam/PBZ.exe; "${cmd[@]}"'
+
 
 
 curl -fsSL https://raw.githubusercontent.com/brcly/linuwux-runtime/main/install.sh | bash
